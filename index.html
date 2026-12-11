@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Rawin camiseta de volta</title>
+<meta name="claude:search" content="Estudo sobre um programa de fidelidade em que o cliente devolve a camiseta usada, ganha 15% de crédito na próxima compra e a peça é reaproveitada numa linha de upcycling. Página editorial de moda com fotos de campanha, o ciclo da peça animado, comparação com marcas que já fizeram algo parecido, calculadora de quando a conta fecha, riscos, lei e um regulamento em forma de etiqueta. Parecido com um relatório de economia circular ou de programa de trade-in e recompra de roupas.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;700;800;900&display=swap" rel="stylesheet">
+<style>
+/* VOICE  editorial de moda: lookbook da marca que explica um programa; leigo primeiro, técnico depois
+   IDEA   o lookbook da Rawin: fotos de campanha em sangria, painel de madeira escuro, etiqueta de cuidados como regulamento
+   PICTURE foto de campanha Art Upcycle em tela cheia; depois o caminho da camiseta em 4 fotos com a peça viajando no trilho
+   COLOUR madeira quase preta #16110d, papel cru #efece6, limão Rawin #d7f04a como único acento
+   TYPE   Hanken Grotesk 900 em caixa grande e apertada para títulos, 400/500 no texto; logo manuscrita da marca
+   LAYOUT laptop: faixas cheias alternando escuro/papel/limão; celular: tudo empilha, foto antes do texto */
+:root{color-scheme:light;--dk:#16110d;--dk2:#211913;--wood:#3a2619;--pp:#efece6;--card:#f8f6f1;--ink:#16110d;--mute:#6a645a;--ln:#d6d0c3;--lim:#d7f04a;--red:#e2553f}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:76px;scroll-behavior:smooth}
+body{margin:0;background:var(--pp);color:var(--ink);font:16.5px/1.6 "Hanken Grotesk",system-ui,sans-serif;overflow-x:clip}
+img{max-width:100%;display:block}
+a{color:inherit;text-underline-offset:3px}
+h1,h2,h3{margin:0;font-weight:900;letter-spacing:-.035em;line-height:.98}
+h1{font-size:clamp(42px,6.6vw,88px);text-wrap:balance}
+h2{font-size:clamp(34px,4.6vw,60px);text-wrap:balance}
+h3{font-size:21px;letter-spacing:-.015em;line-height:1.15;margin-bottom:8px}
+p{margin:0 0 12px;max-width:66ch}
+.band{padding-block:clamp(48px,7vw,110px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.dark{background:var(--dk);color:var(--pp)}
+.lim{background:var(--lim);color:var(--dk)}
+.kick{display:inline-flex;align-items:center;gap:10px;font-weight:700;font-size:15px;margin-bottom:18px}
+.kick::before{content:"";width:28px;height:3px;background:currentColor;border-radius:2px}
+.dark .kick{color:var(--lim)}
+.intro{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(20px,4vw,64px);align-items:end;margin-bottom:clamp(28px,4vw,48px)}
+.intro p{font-size:18px;margin:0}
+.dark .intro p,.dark .mute{color:#b9b0a2}
+.mute{color:var(--mute)}
+/* topo */
+.bar0{position:fixed;inset:0 0 auto 0;z-index:9;display:flex;justify-content:space-between;align-items:center;gap:14px;padding:12px max(4vw,16px);transition:background .3s,box-shadow .3s}
+.bar0.solid{background:rgba(22,17,13,.92);box-shadow:0 1px 0 rgba(255,255,255,.08)}
+.bar0 img{height:34px;width:auto}
+.nav{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
+.nav a{flex:none;text-decoration:none;color:var(--pp);font-weight:700;font-size:14px;padding:9px 13px;border-radius:99px}
+.nav a:hover,.nav a:focus-visible{background:rgba(239,236,230,.14)}
+/* hero */
+.hero{position:relative;min-height:min(100svh,940px);display:grid;align-items:end;color:var(--pp);overflow:hidden;background:var(--dk)}
+.hero picture img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:62% 30%;animation:kb 2.6s cubic-bezier(.2,.7,.2,1) both}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(22,17,13,.94) 0%,rgba(22,17,13,.78) 38%,rgba(22,17,13,.15) 72%),linear-gradient(0deg,rgba(22,17,13,.9),transparent 45%)}
+.hero .in{position:relative;z-index:2;padding:120px max(5vw,16px) clamp(36px,6vw,80px);max-width:1240px;margin:0 auto;width:100%}
+.hero h1{max-width:12.5ch}
+.hero h1 em{font-style:normal;color:var(--lim)}
+.hero .lead{font-size:clamp(17px,1.6vw,20px);max-width:44ch;color:#d9d2c6;margin-top:20px}
+.rise{animation:rise .9s cubic-bezier(.2,.7,.2,1) both}
+.d1{animation-delay:.15s}.d2{animation-delay:.3s}.d3{animation-delay:.45s}.d4{animation-delay:.6s}
+@keyframes rise{from{opacity:0;transform:translateY(26px)}}
+@keyframes kb{from{transform:scale(1.1)}}
+.stats{display:flex;flex-wrap:wrap;gap:clamp(18px,3vw,44px);margin-top:28px;padding-top:22px;border-top:1px solid rgba(239,236,230,.2)}
+.stat b{display:block;font-size:clamp(34px,4vw,52px);font-weight:900;letter-spacing:-.04em;line-height:1;color:var(--lim)}
+.stat span{font-size:14px;color:#cfc7ba}
+.verdict{margin-top:26px;max-width:560px;background:var(--lim);color:var(--dk);border-radius:18px;padding:18px 22px;font-size:17px;font-weight:500}
+.verdict p{margin:0}
+/* ciclo */
+.rail{position:relative;height:120px;margin:0 6% 8px}
+.rail .ln{position:absolute;left:0;right:0;top:78px;height:3px;background:repeating-linear-gradient(90deg,#5a4637 0 10px,transparent 10px 18px)}
+.rail .done{position:absolute;left:0;top:78px;height:3px;background:var(--lim);width:0}
+.rail .tee{position:absolute;top:18px;width:116px;transform:translateX(-50%);filter:drop-shadow(0 12px 14px rgba(0,0,0,.45))}
+.rail .tee img{width:100%}
+.rail .cp{position:absolute;top:0;right:-8px;background:var(--lim);color:var(--dk);font-weight:900;font-size:17px;border-radius:8px;padding:3px 10px;opacity:0;transform:scale(.6) rotate(-8deg);transition:opacity .3s,transform .4s cubic-bezier(.3,1.6,.5,1)}
+.rail .cp.on{opacity:1;transform:scale(1) rotate(-8deg)}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(10px,1.6vw,20px)}
+.st{position:relative;border-radius:16px;overflow:hidden;background:var(--dk2);outline:2px solid transparent;transition:outline-color .3s,transform .4s}
+.st img{aspect-ratio:4/5;object-fit:cover;width:100%;filter:saturate(.85) brightness(.8);transition:filter .4s}
+.st .cap{position:absolute;inset:auto 0 0 0;padding:44px 16px 16px;background:linear-gradient(0deg,rgba(22,17,13,.95),transparent)}
+.st .cap b{display:block;font-size:20px;letter-spacing:-.02em}
+.st .cap span{font-size:14px;color:#cfc7ba}
+.st .n{position:absolute;top:12px;left:12px;width:34px;height:34px;border-radius:50%;background:var(--pp);color:var(--dk);display:grid;place-items:center;font-weight:900}
+.st.on{outline-color:var(--lim);transform:translateY(-6px)}
+.st.on img{filter:none}
+.st.on .n{background:var(--lim)}
+/* cards papel */
+.split{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(20px,4vw,56px);align-items:start}
+.photo{position:sticky;top:90px;border-radius:20px;overflow:hidden}
+.photo img{width:100%;aspect-ratio:3/4;object-fit:cover}
+.photo figcaption{position:absolute;left:14px;bottom:14px;background:var(--pp);border-radius:99px;padding:6px 14px;font-size:13.5px;font-weight:700}
+.g2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.g3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.card{background:var(--card);border-radius:18px;padding:22px;border:1px solid var(--ln)}
+.card p:last-child{margin-bottom:0}
+.big0{font-size:56px;font-weight:900;letter-spacing:-.05em;line-height:.9;color:transparent;-webkit-text-stroke:1.5px var(--dk);margin-bottom:12px}
+/* barras */
+.bars{display:grid;gap:10px}
+.bar{display:grid;grid-template-columns:minmax(0,14em) minmax(0,1fr) 4.4em;gap:14px;align-items:center;padding:6px 0}
+.bar .who{font-weight:700;font-size:15.5px;line-height:1.25}
+.bar .who small{display:block;color:var(--mute);font-weight:400;font-size:13.5px}
+.track{height:30px;background:#e2ddd2;border-radius:99px;overflow:hidden}
+.fill{height:100%;background:var(--dk);border-radius:99px;transform-origin:left;transform:scaleX(0);transition:transform 1.1s cubic-bezier(.2,.8,.2,1)}
+.go .fill{transform:none}
+.bar.me .fill{background:var(--lim);box-shadow:inset 0 0 0 2px var(--dk)}
+.bar.me{background:var(--dk);color:var(--pp);border-radius:16px;padding:10px 14px;margin-inline:-14px}
+.bar.me .who small{color:#cfc7ba}.bar.me .track{background:#3a2e25}
+.bar .v{text-align:right;font-weight:900;font-size:20px;white-space:nowrap;font-variant-numeric:tabular-nums}
+/* casos */
+.cases{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:14px}
+.dark .card{background:var(--dk2);border-color:#33281f;color:var(--pp)}
+.cases h3{display:flex;justify-content:space-between;gap:10px;align-items:baseline}
+.cases h3 span{font-size:13.5px;font-weight:500;color:#a99f90;white-space:nowrap;letter-spacing:0}
+.cases dl{margin:0;display:grid;gap:2px;font-size:15px;color:#d9d2c6}
+.cases dt{font-weight:700;display:inline;color:var(--pp)}
+.cases dd{margin:0 0 8px}
+.cases a{color:var(--lim)}
+.tag{display:inline-block;font-size:12.5px;font-weight:800;border-radius:99px;padding:4px 11px;margin-bottom:12px}
+.ok{background:var(--lim);color:var(--dk)}
+.mid{background:var(--pp);color:var(--dk)}
+.bad{background:var(--red);color:#fff}
+.legend{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:20px}
+.legend .tag{margin:0}
+/* calculadora */
+.presets{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 22px}
+button{font:inherit;font-weight:800;font-size:14.5px;min-height:46px;padding:0 18px;border-radius:99px;border:2px solid var(--dk);background:transparent;color:var(--dk);cursor:pointer;transition:background .2s,color .2s}
+button[aria-pressed=true],button:hover{background:var(--dk);color:var(--lim)}
+button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid var(--lim);outline-offset:2px;box-shadow:0 0 0 6px var(--dk)}
+.calc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(18px,3vw,40px);align-items:start}
+.ctl{display:grid;gap:10px;background:var(--card);border:1px solid var(--ln);border-radius:20px;padding:22px}
+.ctl label{display:grid;gap:2px;font-weight:500;font-size:15px}
+.ctl label span{display:flex;justify-content:space-between;gap:8px}
+.ctl output{font-weight:900;white-space:nowrap;font-variant-numeric:tabular-nums}
+input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:44px;background:transparent;margin:0}
+input[type=range]::-webkit-slider-runnable-track{height:6px;border-radius:3px;background:linear-gradient(90deg,var(--dk) var(--v,50%),#d8d2c6 var(--v,50%))}
+input[type=range]::-moz-range-track{height:6px;border-radius:3px;background:#d8d2c6}
+input[type=range]::-moz-range-progress{height:6px;border-radius:3px;background:var(--dk)}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:24px;height:24px;border-radius:50%;background:var(--lim);border:3px solid var(--dk);margin-top:-9px}
+input[type=range]::-moz-range-thumb{width:18px;height:18px;border-radius:50%;background:var(--lim);border:3px solid var(--dk)}
+.res{position:sticky;top:90px;background:var(--dk);color:var(--pp);border-radius:22px;padding:clamp(22px,3vw,34px);overflow:hidden}
+.res .lbl{font-weight:700;color:#cfc7ba}
+.bign{font-size:clamp(48px,7vw,84px);font-weight:900;line-height:.95;letter-spacing:-.05em;white-space:nowrap;margin:6px 0 4px}
+.res .pos{color:var(--lim)}.res .neg{color:#ff8a72}
+.res hr{border:0;border-top:1px solid #3a2e25;margin:18px 0}
+.res p{font-size:15px;color:#d9d2c6}
+.meter{height:14px;border-radius:7px;background:#3a2e25;position:relative;margin:12px 0 8px}
+.meter i{position:absolute;inset:0 auto 0 0;background:var(--lim);border-radius:7px;transition:width .3s}
+.meter b{position:absolute;top:-7px;width:3px;height:28px;background:var(--pp);border-radius:2px;transition:left .3s}
+/* prazo */
+.tl{position:relative;margin:34px 0 10px;height:120px}
+.tl .base{position:absolute;left:0;right:0;top:52px;height:22px;border-radius:11px;background:rgba(22,17,13,.14)}
+.tl .used{position:absolute;left:0;top:52px;height:22px;border-radius:11px;background:var(--dk);width:12.5%}
+.tl .free{position:absolute;left:12.5%;right:0;top:52px;height:22px;border-radius:11px;background:repeating-linear-gradient(135deg,rgba(22,17,13,.35) 0 6px,transparent 6px 12px)}
+.tl .pin{position:absolute;top:0;transform:translateX(-50%);text-align:center;font-size:14px;font-weight:800;white-space:nowrap}
+.tl .pin::after{content:"";display:block;width:2px;height:30px;background:var(--dk);margin:6px auto 0}
+.tl .pin.l{transform:none;text-align:left}.tl .pin.l::after{margin-left:0}
+.tl .pin.r{transform:translateX(-100%);text-align:right}.tl .pin.r::after{margin-right:0}
+.tl .lab{position:absolute;top:84px;left:12.5%;font-size:14px;font-weight:500}
+.lim .card{background:rgba(255,255,255,.55);border-color:rgba(22,17,13,.15)}
+/* tabela */
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15.5px}
+th,td{text-align:left;vertical-align:top;padding:14px 14px;border-bottom:1px solid var(--ln)}
+th{font-size:13.5px;font-weight:800;color:var(--mute)}
+td:first-child{font-weight:800}
+.num{flex:none;width:42px;height:42px;border-radius:50%;background:var(--dk);color:var(--lim);display:grid;place-items:center;font-weight:900;margin-bottom:14px}
+/* proposta */
+.prop{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(20px,4vw,60px);align-items:center}
+.prop .pic{border-radius:22px;overflow:hidden;position:relative}
+.prop .pic img{width:100%;aspect-ratio:3/4;object-fit:cover}
+.prop .pic span{position:absolute;left:16px;bottom:16px;background:var(--lim);color:var(--dk);font-weight:800;border-radius:99px;padding:7px 14px;font-size:14px}
+.hang{position:relative;background:var(--pp);color:var(--dk);border-radius:22px 22px 22px 22px;padding:clamp(26px,3.4vw,42px);padding-top:clamp(52px,5vw,64px);transform:rotate(-1.2deg);box-shadow:0 30px 60px rgba(0,0,0,.45)}
+.hang::before{content:"";position:absolute;top:20px;left:50%;width:22px;height:22px;margin-left:-11px;border-radius:50%;background:var(--dk);box-shadow:inset 0 0 0 4px #c9c2b5}
+.hang .hd{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;border-bottom:2px dashed #c9c2b5;padding-bottom:14px;margin-bottom:16px}
+.hang .hd img{height:40px;width:auto}
+.hang ol{margin:0;padding-left:22px;display:grid;gap:9px;font-size:15.5px}
+.hang li::marker{font-weight:900}
+.src{columns:2 340px;column-gap:32px;font-size:14px;padding-left:20px;color:var(--mute)}
+.src li{break-inside:avoid;margin-bottom:7px;overflow-wrap:anywhere}
+.src a{color:var(--ink)}
+footer{background:var(--dk);color:#b9b0a2;font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+footer img{height:44px;width:auto}
+.ref a{font-weight:700}
+@media(max-width:960px){.intro,.split,.calc,.prop{grid-template-columns:minmax(0,1fr)}.photo,.res{position:static}.photo img{aspect-ratio:4/3}.g3{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:760px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}.rail{margin:0 12%}.nav{display:none}.hero::after{background:linear-gradient(0deg,rgba(22,17,13,.97) 30%,rgba(22,17,13,.55) 70%,rgba(22,17,13,.25))}.hero{min-height:auto}.hero .in{padding-top:300px}}
+@media(max-width:600px){.g2{grid-template-columns:minmax(0,1fr)}.bar{grid-template-columns:minmax(0,1fr) 3.8em}.bar .track{grid-column:1/-1;grid-row:2}.bar .v{grid-row:1;grid-column:2}.tl .pin{font-size:12.5px}.stack thead{display:none}.stack tr{display:grid;padding-block:12px;border-bottom:1px solid var(--ln)}.stack td{border:0;padding:3px 0}.stack td::before{content:attr(data-l);display:block;font-weight:700;font-size:13px;color:var(--mute)}.st .cap b{font-size:17px}.rail .tee{width:84px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<header class="bar0" id="bar0">
+  <a href="#topo" aria-label="Rawin, voltar ao topo"><img src="img/logo_w.png" alt="Rawin"></a>
+  <nav class="nav" aria-label="Seções">
+    <a href="#ciclo">O ciclo</a><a href="#simples">Em resumo</a><a href="#quem-ja-faz">Quem já faz</a><a href="#conta">A conta</a><a href="#prazo">O prazo</a><a href="#riscos">Riscos e lei</a><a href="#proposta">Proposta</a>
+  </nav>
+</header>
+
+<section class="hero" id="topo">
+  <picture><source media="(max-width:760px)" srcset="img/hero_m.jpg"><img src="img/hero.jpg" alt="Casal com jaquetas Art Upcycle da Rawin diante de painel de madeira"></picture>
+  <div class="in">
+    <div class="kick rise" style="color:var(--lim)">Estudo · programa de fidelidade</div>
+    <h1 class="rise d1">Sua camiseta volta. <em>Você ganha 15%.</em></h1>
+    <p class="lead rise d2">O cliente devolve a camiseta Rawin usada, ganha 15% na próxima compra e a peça vira matéria-prima da Art Upcycle. Pesquisamos quem já fez, se a conta fecha e como lançar.</p>
+    <div class="verdict rise d3"><p><b>Conclusão:</b> dá para fazer, e 15% é o percentual certo. O lucro depende de quem paga o frete da volta, e o prazo deve ser "a partir de 6 meses", não "com 6 meses".</p></div>
+    <div class="stats rise d4">
+      <div class="stat"><b>23</b><span>programas analisados</span></div>
+      <div class="stat"><b>9</b><span>no Brasil</span></div>
+      <div class="stat"><b>R$ 23</b><span>de lucro por peça, no cenário-base</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="band dark" id="ciclo"><div class="wrap">
+  <div class="intro"><div><div class="kick">O caminho da peça</div><h2>Da compra à Art Upcycle, em quatro passos</h2></div><p>A camiseta sai da loja, vive com o cliente, volta para a Rawin e vira outra peça. O cupom de 15% é o que faz o cliente voltar para a loja.</p></div>
+  <div class="rail" aria-hidden="true"><div class="ln"></div><div class="done" id="done"></div><div class="tee" id="tee"><img src="img/raglan.webp" alt=""><span class="cp" id="cp">15%</span></div></div>
+  <div class="steps" id="steps">
+    <figure class="st" style="margin:0"><img src="img/compra.jpg" alt="Modelo com camiseta preta Rawin"><span class="n">1</span><figcaption class="cap"><b>Compra</b><span>Camiseta Rawin, com etiqueta e número de pedido.</span></figcaption></figure>
+    <figure class="st" style="margin:0"><img src="img/uso.jpg" alt="Casal usando peças Rawin"><span class="n">2</span><figcaption class="cap"><b>Usa</b><span>A partir de 6 meses, pode devolver quando quiser.</span></figcaption></figure>
+    <figure class="st" style="margin:0"><img src="img/volta.jpg" alt="Modelo com camiseta cinza Rawin"><span class="n">3</span><figcaption class="cap"><b>Devolve</b><span>Entrega na loja e recebe o cupom de 15%.</span></figcaption></figure>
+    <figure class="st" style="margin:0"><img src="img/corte.jpg" alt="Tesoura cortando tecido para upcycling"><span class="n">4</span><figcaption class="cap"><b>Vira Art Upcycle</b><span>O tecido é cortado e vira uma peça nova.</span></figcaption></figure>
+  </div>
+</div></section>
+
+<section class="band" id="simples"><div class="wrap">
+  <div class="intro"><div><div class="kick">Em linguagem simples</div><h2>Seis respostas para quem não é da área</h2></div><p class="mute">Os números, as fontes e a conta detalhada vêm logo depois.</p></div>
+  <div class="split">
+    <figure class="photo" style="margin:0"><img src="img/lado.jpg" alt="Modelo com jaqueta verde Rawin vista de costas" loading="lazy"><figcaption>Rawin · campanha</figcaption></figure>
+    <div class="g2">
+      <div class="card"><div class="big0">01</div><h3>Como funciona</h3><p>O cliente compra uma camiseta Rawin. Depois de alguns meses, devolve a peça usada. A Rawin confere e manda um cupom de 15% para a próxima compra. A camiseta vira tecido para a Art Upcycle.</p></div>
+      <div class="card"><div class="big0">02</div><h3>Alguém já faz isso?</h3><p>Sim. A Malwee deu exatamente 15% por peça doada. A Nudie Jeans, na Suécia, dá 20%. A Patagonia, nos EUA, cerca de 20%. É uma ideia testada, não uma aposta.</p></div>
+      <div class="card"><div class="big0">03</div><h3>Por que funciona</h3><p>O cupom só custa quando o cliente volta para comprar. E quem volta costuma gastar mais que o desconto: em pesquisas com vales, de 44% a 68% das pessoas gastam acima do valor.</p></div>
+      <div class="card"><div class="big0">04</div><h3>Onde dá errado</h3><p><b>Frete:</b> se a Rawin pagar o envio de volta, ele come o lucro. <b>Promessa verde vazia:</b> a H&amp;M foi flagrada com peças "recicladas" indo parar na África. <b>Regras complicadas</b> afastam o cliente.</p></div>
+      <div class="card"><div class="big0">05</div><h3>Uma mudança importante</h3><p>Pedir a camiseta com 6 meses soa como descarte precoce, porque uma camiseta dura uns 4 anos. Melhor: "a partir de 6 meses, quando quiser". Nenhuma marca pesquisada exige tempo mínimo de uso.</p></div>
+      <div class="card"><div class="big0">06</div><h3>O que a Rawin ganha</h3><p>Um motivo para o cliente voltar, matéria-prima própria para a Art Upcycle e uma história verdadeira: "essa jaqueta foi feita com 12 camisetas que voltaram".</p></div>
+    </div>
+  </div>
+</div></section>
+
+<section class="band" id="quem-ja-faz" style="padding-top:0"><div class="wrap">
+  <div class="intro"><div><div class="kick">Comparação</div><h2>15% fica no meio do que o mercado paga</h2></div><p class="mute">Quanto cada marca devolve ao cliente por peça usada. Onde o valor é fixo, usei a equivalência que a fonte informa.</p></div>
+  <div class="bars" id="bars"></div>
+  <p class="mute" style="margin-top:16px;font-size:14px">Patagonia: cerca de 20% do preço de tabela. Arc'teryx: 30% hoje, 20% como padrão anterior. C&amp;A: só em campanha, para compras acima de R$ 200. Lilica&amp;Tigor: 30% do preço de etiqueta, com etiqueta do projeto na peça.</p>
+</div></section>
+
+<section class="band dark" id="casos"><div class="wrap">
+  <div class="intro"><div><div class="kick">Casos reais</div><h2>O que cada marca fez, e o que aconteceu</h2></div><p>Os onze casos mais úteis para a Rawin, de fora e do Brasil.</p></div>
+  <div class="legend"><span class="tag ok">deu certo</span><span class="tag mid">ensina, com ressalvas</span><span class="tag bad">deu errado</span></div>
+  <div class="cases" id="cases"></div>
+</div></section>
+
+<section class="band" id="conta"><div class="wrap">
+  <div class="intro"><div><div class="kick">A conta</div><h2>Quando o cupom dá lucro</h2></div><p class="mute">Mexa nos controles. O resultado é por cliente que devolve uma camiseta. Os valores iniciais são premissas da pesquisa, não dados da Rawin: troque pelos números reais da loja.</p></div>
+  <div class="presets" role="group" aria-label="Cenários prontos">
+    <button type="button" data-p="loja" aria-pressed="true">Entrega na loja</button>
+    <button type="button" data-p="correio" aria-pressed="false">Rawin paga o correio</button>
+    <button type="button" data-p="ruim" aria-pressed="false">Cenário ruim</button>
+  </div>
+  <div class="calc">
+    <div class="ctl" id="ctl"></div>
+    <div class="res" aria-live="polite">
+      <div class="lbl">Lucro esperado por camiseta devolvida</div>
+      <div class="bign" id="rv">R$ 0</div>
+      <p id="rtxt"></p>
+      <hr>
+      <div class="lbl">Até onde aguenta</div>
+      <div class="meter"><i id="mq"></i><b id="mb"></b></div>
+      <p id="btxt"></p>
+      <hr>
+      <p style="font-size:13.5px;opacity:.75;margin:0">Fórmula: uso do cupom × (lucro da nova compra × parte que só comprou por causa do cupom − valor do cupom) − frete da volta.</p>
+    </div>
+  </div>
+  <div class="g2" style="margin-top:22px">
+    <div class="card"><h3>O que melhora a conta e não entrou</h3><p>Cliente novo atraído pelo programa (47% dos consumidores preferem marcas que dão crédito por peça usada, segundo o ThredUp 2025), o valor da camiseta como matéria-prima da Art Upcycle e a divulgação espontânea.</p></div>
+    <div class="card"><h3>O que piora e não entrou</h3><p>Tempo da equipe para conferir e separar as peças, envio do que não serve para uma recicladora (não achamos preço por kg no Brasil) e cupom usado por quem compraria de qualquer jeito.</p></div>
+  </div>
+</div></section>
+
+<section class="band lim" id="prazo"><div class="wrap">
+  <div class="intro"><div><div class="kick">O prazo</div><h2>Carência, não data marcada</h2></div><p>Uma camiseta fica com o dono, em média, cerca de 4 anos (WRAP, 2022). Pedir a peça com 6 meses tira a camiseta de uso uns 3 anos antes do normal, e isso contradiz o discurso.</p></div>
+  <div class="tl" aria-label="Linha do tempo de 4 anos de uma camiseta">
+    <div class="base"></div><div class="free"></div><div class="used"></div>
+    <div class="pin l" style="left:0">Compra</div>
+    <div class="pin" style="left:12.5%">6 meses</div>
+    <div class="pin" style="left:25%">1 ano</div>
+    <div class="pin r" style="left:100%">~4 anos de vida</div>
+    <div class="lab">daqui em diante, pode devolver quando quiser</div>
+  </div>
+  <div class="g3" style="margin-top:22px">
+    <div class="card"><span class="tag bad">Evitar</span><h3>"Devolva com 6 meses"</h3><p>Parece desconto com atraso e convida a crítica de descarte precoce.</p></div>
+    <div class="card"><span class="tag mid" style="background:var(--dk);color:var(--pp)">Possível</span><h3>"Devolva com 1 ano"</h3><p>Mais coerente, mas muita gente esquece. A Mud Jeans amarrou tudo a um ciclo fixo de 12 meses e encerrou o modelo em 2026.</p></div>
+    <div class="card" style="background:var(--dk);color:var(--pp);border-color:var(--dk)"><span class="tag ok">Recomendado</span><h3>"A partir de 6 meses, quando quiser"</h3><p>Sem data-limite, com lembrete por e-mail aos 6 e aos 12 meses. É o mais parecido com Arc'teryx e Patagonia, que aceitam a qualquer momento.</p></div>
+  </div>
+</div></section>
+
+<section class="band" id="riscos"><div class="wrap">
+  <div class="intro"><div><div class="kick">Riscos</div><h2>O que pode dar errado, e como evitar</h2></div><p class="mute">Sete riscos que apareceram nos casos e na pesquisa de custos.</p></div>
+  <div class="scroll"><table class="stack">
+    <thead><tr><th>Risco</th><th>O que pode acontecer</th><th>Como evitar</th></tr></thead>
+    <tbody id="risk"></tbody>
+  </table></div>
+
+  <div class="intro" style="margin-top:clamp(48px,6vw,90px)"><div><div class="kick">Lei e impostos</div><h2>Pode fazer, com regras escritas</h2></div><p class="mute">Não é aconselhamento jurídico: os pontos marcados precisam de advogado ou contador.</p></div>
+  <div class="g2">
+    <div class="card"><span class="tag ok">Pode fazer</span><h3>O programa é voluntário</h3><p>A Lei de Resíduos Sólidos (12.305/2010) não obriga a logística reversa de roupa. O PL 270/22, que criaria essa obrigação, ainda está em tramitação.</p></div>
+    <div class="card"><span class="tag mid" style="background:var(--dk);color:var(--pp)">Advogado</span><h3>Regras escritas antes de começar</h3><p>Pelo Código de Defesa do Consumidor (art. 30), o que foi anunciado obriga a loja. Prazo, validade do cupom, compra mínima e "1 cupom por peça" precisam estar num regulamento publicado. O Procon-SP orienta deixar a validade do vale por escrito.</p></div>
+    <div class="card"><span class="tag mid" style="background:var(--dk);color:var(--pp)">Contador</span><h3>Nota fiscal do cupom e da peça</h3><p>Desconto incondicional na nota sai da base do ICMS, mas um cupom com condição pode ser tratado de outro jeito. Falta definir se a peça usada entra com nota de entrada, como mercadoria ou como resíduo.</p></div>
+    <div class="card"><span class="tag bad">Cuidado</span><h3>Propaganda verde tem regra nova</h3><p>O CONAR atualizou as regras contra greenwashing em out/2025: a alegação ambiental precisa ser concreta e verificável. Nada de "100% reciclado" ou "lixo zero"; publique quantas peças voltaram e o que viraram.</p></div>
+  </div>
+
+  <div class="intro" style="margin-top:clamp(48px,6vw,90px)"><div><div class="kick">Na Nuvemshop</div><h2>Dá para rodar sem app</h2></div><p class="mute">O cupom nativo da loja já tem tudo o que o piloto precisa.</p></div>
+  <div class="g3">
+    <div class="card"><div class="num">1</div><h3>Cupom nativo</h3><p>Porcentagem, uso único, validade, compra mínima, valor máximo de desconto e "não combinar com outras promoções".</p></div>
+    <div class="card"><div class="num">2</div><h3>Um código por cliente</h3><p>Ex.: VOLTA-1234, com o número do pedido original. Impede o uso repetido, já que a loja não limita por CPF.</p></div>
+    <div class="card"><div class="num">3</div><h3>Manual no piloto</h3><p>Os apps de cashback da loja não tratam de devolução de peça. No piloto, o cupom é criado à mão; com volume, automatiza pela API.</p></div>
+  </div>
+</div></section>
+
+<section class="band dark" id="proposta"><div class="wrap">
+  <div class="intro"><div><div class="kick">Proposta</div><h2>Piloto de 3 a 6 meses</h2></div><p>Um rascunho de regulamento, em forma de etiqueta, para levar ao advogado e ao contador antes de publicar.</p></div>
+  <div class="prop">
+    <div class="pic"><img src="img/art.jpg" alt="Modelo com jaqueta Art Upcycle da Rawin" loading="lazy"><span>Art Upcycle</span></div>
+    <div class="hang">
+      <div class="hd"><img src="img/logo.png" alt="Rawin"><b style="font-size:18px">Camiseta de volta · regulamento</b></div>
+      <ol>
+        <li><b>Quem pode:</b> qualquer cliente com uma camiseta Rawin, identificada pela etiqueta ou pelo número do pedido.</li>
+        <li><b>Quando:</b> a partir de 6 meses depois da compra, sem data-limite. Lembretes por e-mail aos 6 e aos 12 meses.</li>
+        <li><b>Onde entregar:</b> na loja física ou em evento da marca. Pelo correio, só com postagem paga pelo cliente.</li>
+        <li><b>Estado da peça:</b> qualquer estado. A peça vira Art Upcycle, vai para doação ou segue para reciclagem com parceiro.</li>
+        <li><b>O que ganha:</b> cupom de 15% na próxima compra, de uso único, com código pessoal e desconto máximo de 15% do preço da camiseta devolvida.</li>
+        <li><b>Validade e limites:</b> 90 dias, um cupom por camiseta, não acumulável. Gerado só depois que a peça é recebida e conferida.</li>
+        <li><b>Transparência:</b> a cada trimestre, a Rawin publica quantas camisetas voltaram e o que virou cada lote, com foto.</li>
+      </ol>
+    </div>
+  </div>
+  <div class="g2" style="margin-top:clamp(30px,4vw,56px)">
+    <div class="card"><h3>O que medir no piloto</h3><p>Quantos clientes devolvem, quantos cupons são usados, o valor médio da compra com cupom e quantas vezes esses clientes compram, comparados com quem não participou. Com esses quatro números, a conta deixa de ser premissa.</p></div>
+    <div class="card"><h3>Para fazer antes de lançar</h3><p>Escolher uma recicladora com comprovante de destino (Retalhar ou desfibradora; algodão 100% primeiro), cotar o frete reverso com o CEP real, fechar o regulamento com o advogado e o tratamento fiscal com o contador.</p></div>
+  </div>
+</div></section>
+
+<section class="band" id="fontes"><div class="wrap">
+  <div class="kick">Fontes</div>
+  <p class="mute" style="font-size:14px">Pesquisa feita em 11/12/2026. Números de valor do cliente e de uso de cupom divulgados por Trove e Archive são marketing dessas empresas, não auditoria. Programas brasileiros com fonte de 2022 a 2025 podem não estar mais ativos.</p>
+  <ol class="src" id="src"></ol>
+</div></section>
+
+<footer class="band" style="padding-block:30px"><div class="wrap"><img src="img/logo_w.png" alt="Rawin"><span>Estudo interno preparado para a Rawin · dez/2026. Não é aconselhamento jurídico nem contábil.</span></div></footer>
+
+<script>
+{
+
+const S={
+patagonia:["Patagonia Worn Wear: FAQ","https://wornwear.patagonia.com/faq"],
+popsci:["Popular Science: resultados do Worn Wear 2026","https://www.popsci.com/gear/patagonia-worn-wear-used-outdoor-gear/"],
+tnf:["The North Face: política Renewed","https://www.thenorthface.com/en-us/policies/renewedtradein"],
+tnf2:["Retail Dive: North Face troca de operador","https://www.retaildive.com/news/north-face-archive-renewed-resale-expansion/728803"],
+levis:["Levi's: FAQ de trade-in","https://help.levi.com/hc/en-us/articles/28699480091533-Levi-s-Stores-Trade-In-FAQs"],
+hm1:["Changing Markets: Take-Back Trickery","https://changingmarkets.org/report/take-back-trickery-an-investigation-into-clothing-take-back-schemes/"],
+hm2:["Affärsvärlden/Aftonbladet: peças da H&M rastreadas","https://www.affarsvarlden.se/artikel/hm-plagg-dumpas-i-u-lander-trots-loften-om-atervinning-aftonbladet"],
+nudie:["Nudie Jeans: Re-use","https://www.nudiejeans.com/blog/re-use-one-of-a-kind-jeans"],
+nudie2:["Good Design: números da Nudie 2022","https://good-design.org/projects/nudie-jeans-break-in-repair-reuse-recycle/"],
+ef:["Trellis: 6 lições da Eileen Fisher","https://trellis.net/article/eileen-fisher-6-lessons-14-years-recycling-clothes/"],
+dec:["LSA: resultados Decathlon 2025","https://www.lsa-conso.fr/decathlon-les-bons-resultats-2025-de-l-enseigne-de-sport-decryptes-en-11-chiffres-cles,465196"],
+arc:["Arc'teryx: ReBird trade-in","https://arcteryx.com/us/en/rebird/trade-in"],
+mud:["RetailDetail: Mud Jeans encerra o leasing","https://www.retaildetail.eu/news/fashion/mud-jeans-is-discontinuing-its-pioneering-circular-leasing-model/"],
+mud2:["Just Style: falência da Mud Jeans","https://www.just-style.com/news/mud-jeans-bankruptcy-debt/"],
+ca:["Mercado & Consumo: moda circular em Riachuelo, C&A e Farm","https://mercadoeconsumo.com.br/21/08/2026/sustentabilidade/do-brecho-as-grandes-redes-moda-circular-ganha-forca-na-riachuelo-ca-e-farm-rio/"],
+ca2:["Marcas pelo Mundo: campanha Desapega C&A","https://marcaspelomundo.com.br/anunciantes/ca-conecta-dia-dos-namorados-a-moda-circular-com-campanha-de-descarte-consciente/"],
+malwee:["Exame: Malwee troca roupa usada por desconto","https://exame.com/esg/reciclagem-de-roupas-malwee-oferece-moletom-novo-em-troca-de-roupa-usada"],
+lilica:["Mercado & Consumo: Lilica&Tigor e Enjoei","https://mercadoeconsumo.com.br/2022/01/12/em-parceria-com-enjoei-lojas-de-roupas-infantis-recebem-devolucao-de-pecas-usadas-para-venda-na-internet/"],
+insecta:["SEMIL-SP: Insecta e calçados usados","https://semil.sp.gov.br/educacaoambiental/2025/02/sapatos-usados/"],
+troc:["Mercado & Consumo: TROC encerra operações","https://mercadoeconsumo.com.br/25/02/2025/destaque-do-dia/troc-encerra-operacoes-em-meio-a-ajustes-do-grupo-azzas/"],
+repassa:["PR Newswire: resultados Repassa","https://www.prnewswire.com/br/comunicados-para-a-imprensa/repassa-evita-emissao-de-quase-6-mil-toneladas-de-co2-e-valida-sua-jornada-sustentavel-302179135.html"],
+thredup:["ThredUp Resale Report 2025","https://www.thredup.com/resale/2025"],
+tsg:["Retail Dive: TSG/Bank of America sobre vales 2026","https://www.retaildive.com/press-release/20260406-gift-cards-are-gaining-momentum-as-a-revenue-driver-in-2026-new-tsg-and-ba-1"],
+gcva:["Payments Journal: GCVA, gasto acima do vale","https://www.paymentsjournal.com/gift-cards-lead-to-even-more-consumer-spending/"],
+wrap:["FashionNetwork: WRAP 2022, vida útil das roupas","https://au.fashionnetwork.com/news/Britons-have-too-much-unworn-clothing-but-also-becoming-more-thrifty-WRAP-report,1446615.html"],
+margem:["EightX: margem bruta de vestuário","https://eightx.co/blog/apparel-financial-benchmark"],
+claim:["Claimlane: programas de trade-in","https://www.claimlane.com/resources/blog/trade-in-buyback-programs"],
+pnrs:["Lei 12.305/2010, art. 33","https://www.legjur.com/legislacao/art/lei_00123052010-33"],
+pl:["Câmara: PL de logística reversa têxtil","https://www.camara.leg.br/noticias/855852-projeto-cria-sistema-nacional-de-logistica-reversa-para-residuos-texteis"],
+cdc:["Código de Defesa do Consumidor","https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm"],
+procon:["Procon-SP: validade de vales","https://www.procon.sp.gov.br/dia-dos-namorados-procon-sp-da-dicas-para-nao-tornar-amor-em-dor-de-cabeca/"],
+conar:["Meio & Mensagem: CONAR e greenwashing","https://www.meioemensagem.com.br/comunicacao/conar-reforca-regras-para-combater-greenwashing"],
+sefaz:["SEFAZ-SP: desconto incondicional (RC 8956/2016)","https://legislacao.fazenda.sp.gov.br/Paginas/RC8956_2016.aspx"],
+cupom:["Nuvemshop: como criar cupons","https://atendimento.nuvemshop.com.br/pt_BR/cupons/como-criar-cupons-de-desconto"],
+melhor:["Melhor Envio: logística reversa","https://melhorenvio.com.br/blog/sobre-nos/melhor-envio-logistica-reversa/"],
+emf:["Ellen MacArthur Foundation: moda","https://www.ellenmacarthurfoundation.org/topics/fashion/action"],
+retalhar:["Portal da Indústria: onde descartar roupas","https://noticias.portaldaindustria.com.br/noticias/sustentabilidade/como-descartar-roupas-que-nao-posso-doar/"]
+};
+const keys=Object.keys(S);
+const ref=k=>`<a href="${S[k][1]}" target="_blank" rel="noopener">[${keys.indexOf(k)+1}]</a>`;
+document.getElementById('src').innerHTML=keys.map(k=>`<li><a href="${S[k][1]}" target="_blank" rel="noopener">${S[k][0]}</a></li>`).join('');
+
+const B=[["C&A","Brasil · só em campanha",10,"ca2"],["Levi's","EUA · peça para descarte",10,"levis"],["Malwee","Brasil · desconto em peça nova",15,"malwee"],["Rawin (proposta)","na próxima compra",15,null,1],["Nudie Jeans","Suécia · em jeans novo",20,"nudie"],["Patagonia","EUA · do preço de tabela",20,"patagonia"],["Arc'teryx","EUA e Canadá · crédito",30,"arc"],["Lilica&Tigor","Brasil · preço de etiqueta",30,"lilica"]];
+document.getElementById('bars').innerHTML=B.map((b,i)=>`<div class="bar${b[4]?' me':''}"><div class="who">${b[0]} ${b[3]?ref(b[3]):''}<small>${b[1]}</small></div><div class="track"><div class="fill" style="width:${b[2]/30*100}%;animation-delay:${i*.07}s"></div></div><div class="v">${b[2]}%</div></div>`).join('');
+
+const C=[
+["Patagonia Worn Wear","EUA","ok","Funcionou","Cerca de 20% do preço em crédito, de US$ 10 a 200. Não aceita camiseta.","Revenda no próprio site, com oficina de conserto.","Cerca de 160 mil itens vendidos e US$ 13 milhões no ano fiscal de 2026. Falta peça: a procura é maior que a oferta.",["popsci","patagonia"]],
+["Nudie Jeans","Suécia","ok","O mais parecido","20% de desconto em um jeans novo ao devolver o usado.","Retalho para conserto gratuito, revenda (Re-use) ou desfibragem.","20.772 jeans coletados em 2022 e só 3.984 revendidos, cerca de 19%. O resto virou matéria-prima, como seria na Rawin.",["nudie","nudie2"]],
+["Malwee","Brasil","ok","Mesmo percentual","15% de desconto em produto novo por peça de qualquer marca; 5 peças valiam um moletom.","Desfibragem e fio reciclado.","7,4 toneladas recicladas entre 2022 e 2024. Não está confirmado se ainda vale em 2026.",["malwee"]],
+["Lilica&Tigor + Enjoei","Brasil","ok","Com etiqueta própria","30% do preço de etiqueta em crédito, cerca de R$ 39.","Revenda na lojinha Re-conta, no Enjoei.","Passou de 3 para 8 lojas em 2022. Exigia a etiqueta do projeto na peça, um bom controle contra fraude.",["lilica"]],
+["Arc'teryx ReBird","EUA e Canadá","mid","Números de fornecedor","30% do preço original em crédito, a qualquer momento, se a peça estiver boa.","Revenda operada pela Trove.","Cerca de 5 mil itens em 6 meses; 20% dos clientes trocaram de novo. Dados da Trove, não auditados.",["arc"]],
+["Eileen Fisher Renew","EUA","mid","Pioneira, sem lucro","US$ 5 por peça, em qualquer estado. A marca não paga o frete.","Revenda, doação e peças refeitas.","Cerca de 2 milhões de peças desde 2009. A diretora diz que ninguém achou ainda um modelo lucrativo.",["ef"]],
+["Levi's SecondHand","EUA","mid","Valor caiu","Vale de US$ 5 a 30 por peça. Começou pagando US$ 15 a 25 em 2020.","Revenda pela Trove.","Só em lojas físicas, 1 troca por mês. Peça sem condição vira 10% de desconto se for descartada.",["levis"]],
+["C&A ReCiclo","Brasil","mid","Grande, quase sem cupom","Normalmente nada. Em 2026, 10% em compras acima de R$ 200 durante uma campanha.","88% doadas via Instituto C&A; o resto é reciclado.","410 mil peças e 135 toneladas desde 2017. Prefere não dar desconto para não estimular o descarte.",["ca","ca2"]],
+["H&M coleta","Global","bad","Alerta de greenwashing","Vale de cerca de £ 5 por sacola, qualquer marca e estado.","Triagem pela Looper; 65% para revenda em 2024.","Rastreadores em peças entregues em 2023 acharam roupas no Benin, na Índia e na África do Sul. Cerca de 3/4 das peças rastreadas de várias marcas não foram reusadas.",["hm1","hm2"]],
+["Mud Jeans","Holanda","bad","Fracassou","Leasing: €5 por mês durante 12 meses, depois troca ou devolve.","Revenda vintage ou reciclagem.","Encerrou o leasing em mai/2026 dizendo que não funciona em escala, e faliu em ago/2026.",["mud","mud2"]],
+["Reserva + TROC","Brasil","bad","Plataforma fechou","Coleta em casa, com crédito ou cashback.","Revenda pela TROC.","A TROC fechou em fev/2025. Depender de plataforma de terceiros é um risco.",["troc"]]
+];
+const lab={ok:"ok",mid:"mid",bad:"bad"};
+document.getElementById('cases').innerHTML=C.map(c=>`<article class="card"><span class="tag ${lab[c[2]]}">${c[3]}</span><h3>${c[0]}<span>${c[1]}</span></h3><dl><div><dt>Cliente ganha: </dt><dd>${c[4]}</dd></div><div><dt>Destino: </dt><dd>${c[5]}</dd></div><div><dt>Resultado: </dt><dd>${c[6]} ${c[7].map(ref).join(' ')}</dd></div></dl></article>`).join('');
+
+const R=[["Cupom para quem compraria de qualquer jeito","A Rawin dá 15% a quem já ia comprar e só perde margem.","Validade de 90 dias, compra mínima e teto de desconto. Comparar quem participa com quem não participa."],
+["Frete da volta","Com R$ 25 por envio, o programa só dá lucro se quase metade das compras com cupom for nova.","Entrega na loja ou em evento; pelo correio, o cliente paga a postagem."],
+["Peça de outra marca ou repetida","Cliente pega cupom com camiseta que não é Rawin.","Aceitar só com etiqueta Rawin ou número do pedido; um cupom por peça comprada."],
+["Cupom usado várias vezes","O mesmo código circula em grupos.","Código pessoal de uso único, não combinável com outras promoções."],
+["Peça indo para o lixo","O discurso desmorona se a peça acabar em aterro.","Recicladora com comprovante de destino; relatório trimestral em quilos e peças."],
+["Propaganda verde exagerada","Reclamação no CONAR ou no Procon.","Frases concretas: \"virou X peças Art Upcycle\". Nunca \"100% reciclado\"."],
+["Tecido misto","Algodão com poliéster ou elastano é difícil de reciclar.","Priorizar a peça no upcycling; preferir algodão 100% nas próximas coleções."]];
+document.getElementById('risk').innerHTML=R.map(r=>`<tr><td><b>${r[0]}</b></td><td>${r[1]}</td><td>${r[2]}</td></tr>`).join('');
+
+const F=[
+{id:"p",l:"Preço da camiseta devolvida",min:100,max:300,st:5,u:"R$"},
+{id:"t",l:"Valor da próxima compra",min:100,max:500,st:10,u:"R$"},
+{id:"m",l:"Margem bruta da Rawin",min:30,max:75,st:1,u:"%"},
+{id:"c",l:"Percentual do cupom",min:5,max:30,st:1,u:"%"},
+{id:"r",l:"Clientes que usam o cupom",min:30,max:100,st:1,u:"%"},
+{id:"f",l:"Frete da volta pago pela Rawin",min:0,max:40,st:1,u:"R$"},
+{id:"q",l:"Comprariam mesmo sem cupom",min:0,max:100,st:1,u:"%"}];
+const P={loja:{p:180,t:180,m:60,c:15,r:85,f:0,q:50},correio:{p:180,t:180,m:60,c:15,r:85,f:25,q:50},ruim:{p:180,t:180,m:55,c:15,r:85,f:30,q:75}};
+const brl=v=>(v<0?'− ':'')+'R$ '+Math.abs(v).toLocaleString('pt-BR',{minimumFractionDigits:2,maximumFractionDigits:2});
+const fmt=(f,v)=>f.u=='R$'?'R$ '+v:v+'%';
+const ctl=document.getElementById('ctl');
+ctl.innerHTML=F.map(f=>`<label for="i${f.id}"><span>${f.l}<output id="o${f.id}"></output></span><input type="range" id="i${f.id}" min="${f.min}" max="${f.max}" step="${f.st}"></label>`).join('');
+const val=k=>+document.getElementById('i'+k).value;
+const calc=()=>{
+  const p=val('p'),t=val('t'),m=val('m')/100,c=val('c')/100,r=val('r')/100,f=val('f'),q=val('q')/100;
+  F.forEach(x=>document.getElementById('o'+x.id).textContent=fmt(x,val(x.id)));
+  const cup=Math.min(c*t,c*p), gp=t*m, e=r*(gp*(1-q)-cup)-f, qs=1-(f/r+cup)/gp;
+  const rv=document.getElementById('rv');rv.textContent=brl(e);rv.className='bign '+(e>=0?'pos':'neg');
+  document.getElementById('rtxt').textContent=`O cupom vale ${brl(cup)} (15% limitado ao preço da peça devolvida). Cada nova compra deixa ${brl(gp)} de lucro bruto.`.replace('15%',Math.round(c*100)+'%');
+  const qc=Math.max(0,Math.min(1,qs));
+  document.getElementById('mq').style.width=(q*100)+'%';document.getElementById('mb').style.left=`calc(${qc*100}% - 1px)`;
+  document.getElementById('btxt').textContent=qs<=0?'Nesse cenário o programa dá prejuízo mesmo se todas as compras com cupom forem novas.':`O programa empata se até ${Math.round(qs*100)}% de quem usa o cupom compraria de qualquer jeito. Hoje o controle está em ${Math.round(q*100)}%: ${q<=qs?'dentro da margem.':'acima do limite, dá prejuízo.'}`;
+};
+const setP=n=>{for(const k in P[n])document.getElementById('i'+k).value=P[n][k];document.querySelectorAll('[data-p]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.p==n));calc()};
+ctl.addEventListener('input',()=>{document.querySelectorAll('[data-p]').forEach(b=>b.setAttribute('aria-pressed','false'));calc()});
+document.querySelectorAll('[data-p]').forEach(b=>b.addEventListener('click',()=>setP(b.dataset.p)));
+setP('loja');
+
+
+document.querySelectorAll('#ctl input').forEach(i=>{const s=()=>i.style.setProperty('--v',((i.value-i.min)/(i.max-i.min)*100)+'%');s();i.addEventListener('input',s)});
+document.querySelectorAll('[data-p]').forEach(b=>b.addEventListener('click',()=>document.querySelectorAll('#ctl input').forEach(i=>i.style.setProperty('--v',((i.value-i.min)/(i.max-i.min)*100)+'%'))));
+document.querySelectorAll('.ref a, .cases a').forEach(a=>a.title='Abrir fonte');
+
+const bar0=document.getElementById('bar0');
+const onScroll=()=>bar0.classList.toggle('solid',scrollY>60);addEventListener('scroll',onScroll,{passive:true});onScroll();
+
+const bars=document.getElementById('bars');
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){bars.classList.add('go');io.disconnect()}}),{threshold:.2});io.observe(bars);
+setTimeout(()=>bars.classList.add('go'),2500);
+
+const tee=document.getElementById('tee'),done=document.getElementById('done'),cp=document.getElementById('cp'),st=[...document.querySelectorAll('.st')];
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const pos=[0,1/3,2/3,1];
+const show=k=>{st.forEach((e,i)=>e.classList.toggle('on',i==k));tee.style.left=(pos[k]*100)+'%';done.style.width=(pos[k]*100)+'%';cp.classList.toggle('on',k>=2);tee.style.opacity=k==3?.35:1};
+if(reduce)show(2);else{
+  tee.style.transition='left 1.1s cubic-bezier(.6,0,.3,1),opacity .6s';done.style.transition='width 1.1s cubic-bezier(.6,0,.3,1)';
+  let k=0;show(0);let tm=setInterval(()=>{k=(k+1)%4;show(k)},2200);
+  st.forEach((e,i)=>e.addEventListener('mouseenter',()=>{clearInterval(tm);k=i;show(i)}));
+  document.getElementById('steps').addEventListener('mouseleave',()=>{clearInterval(tm);tm=setInterval(()=>{k=(k+1)%4;show(k)},2200)});
+}
+}
+</script>
+</body>
+</html>
