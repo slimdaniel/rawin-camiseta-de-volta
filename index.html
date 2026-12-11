@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
 <title>Rawin camiseta de volta</title>
-<meta name="claude:search" content="Estudo sobre um programa de fidelidade em que o cliente devolve a camiseta usada, ganha 15% de crédito na próxima compra e a peça é reaproveitada numa linha de upcycling. Página editorial de moda com fotos de campanha, o ciclo da peça animado, comparação com marcas que já fizeram algo parecido, calculadora de quando a conta fecha, riscos, lei e um regulamento em forma de etiqueta. Parecido com um relatório de economia circular ou de programa de trade-in e recompra de roupas.">
+<meta name="claude:search" content="Estudo sobre um programa de fidelidade, com destino real de tecidos sintéticos e guia do que pode e não pode ser dito na divulgação, em que o cliente devolve a camiseta usada, ganha 15% de crédito na próxima compra e a peça é reaproveitada numa linha de upcycling. Página editorial de moda com fotos de campanha, o ciclo da peça animado, comparação com marcas que já fizeram algo parecido, calculadora de quando a conta fecha, riscos, lei e um regulamento em forma de etiqueta. Parecido com um relatório de economia circular ou de programa de trade-in e recompra de roupas.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;700;800;900&display=swap" rel="stylesheet">
 <style>
@@ -159,6 +159,43 @@ th,td{text-align:left;vertical-align:top;padding:14px 14px;border-bottom:1px sol
 th{font-size:13.5px;font-weight:800;color:var(--mute)}
 td:first-child{font-weight:800}
 .num{flex:none;width:42px;height:42px;border-radius:50%;background:var(--dk);color:var(--lim);display:grid;place-items:center;font-weight:900;margin-bottom:14px}
+.ladder{display:grid;gap:10px;margin:8px 0 6px}
+.rung{display:grid;grid-template-columns:3em minmax(0,1fr);gap:14px;align-items:center}
+.rung .k{font-size:26px;font-weight:900;letter-spacing:-.03em;text-align:center}
+.rung .bx{border-radius:14px;padding:14px 18px;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;align-items:baseline}
+.rung .bx b{font-size:18px}.rung .bx span{font-size:14.5px}
+.r1 .bx{background:var(--lim);color:var(--dk);width:100%}
+.r2 .bx{background:var(--dk);color:var(--pp);width:88%}
+.r3 .bx{background:#8a7b6a;color:#fff;width:76%}
+.r4 .bx{background:#cfc7ba;color:var(--dk);width:64%}
+.chk{list-style:none;padding:0;margin:0;display:grid;gap:10px}
+.chk li{display:grid;grid-template-columns:28px minmax(0,1fr);gap:10px;align-items:start}
+.chk li::before{content:"✓";width:26px;height:26px;border-radius:50%;background:var(--dk);color:var(--lim);display:grid;place-items:center;font-weight:900;font-size:14px}
+.dark .chk li::before{background:var(--lim);color:var(--dk)}
+.dd td:nth-child(1){color:#ff9a86;font-weight:700}
+.dd td:nth-child(2){color:var(--lim);font-weight:700}
+.dd td:nth-child(3){color:#b9b0a2;font-size:14px;font-weight:400}
+.dd th{color:#a99f90;border-color:#33281f}.dd td{border-color:#33281f}
+.gold{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;margin-bottom:clamp(36px,5vw,64px)}
+.gold div{border-top:3px solid var(--lim);padding-top:12px;font-weight:700;font-size:16px;line-height:1.3}
+.gold i{display:block;font-style:normal;font-size:38px;font-weight:900;color:var(--lim);letter-spacing:-.04em;line-height:1;margin-bottom:6px}
+.post{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(20px,4vw,48px);align-items:start;margin-top:clamp(36px,5vw,64px)}
+.phone{background:#0d0a08;border-radius:34px;padding:14px;border:1px solid #33281f;max-width:380px;width:100%;justify-self:center}
+.phone .ph{display:flex;align-items:center;gap:10px;padding:6px 6px 10px}
+.phone .ph img{height:26px;width:auto;background:var(--pp);border-radius:50%;padding:5px 3px}
+.phone .ph b{font-size:14px}
+.phone .shot{border-radius:16px;overflow:hidden;position:relative}
+.phone .shot img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.phone .shot span{position:absolute;left:12px;right:12px;bottom:12px;background:var(--lim);color:var(--dk);font-weight:900;font-size:21px;line-height:1.05;letter-spacing:-.02em;border-radius:12px;padding:12px}
+.phone .txt{font-size:14px;line-height:1.5;color:#e6dfd3;padding:12px 6px 4px}
+.phone .txt p{margin:0 0 8px}
+.qa{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:clamp(36px,5vw,64px)}
+.qa .card h3{color:var(--lim)}
+.qa .card p{color:#d9d2c6}
+.cases2{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.cases2 .card b{display:block;font-size:26px;letter-spacing:-.03em;color:var(--red);line-height:1.05;margin-bottom:6px}
+@media(max-width:960px){.post{grid-template-columns:minmax(0,1fr)}.gold{grid-template-columns:repeat(2,minmax(0,1fr))}.cases2{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.qa,.cases2{grid-template-columns:minmax(0,1fr)}.r2 .bx,.r3 .bx,.r4 .bx{width:100%}.dd td:nth-child(3){font-size:13px}}
 /* proposta */
 .prop{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(20px,4vw,60px);align-items:center}
 .prop .pic{border-radius:22px;overflow:hidden;position:relative}
@@ -188,7 +225,7 @@ footer img{height:44px;width:auto}
 <header class="bar0" id="bar0">
   <a href="#topo" aria-label="Rawin, voltar ao topo"><img src="img/logo_w.png" alt="Rawin"></a>
   <nav class="nav" aria-label="Seções">
-    <a href="#ciclo">O ciclo</a><a href="#simples">Em resumo</a><a href="#quem-ja-faz">Quem já faz</a><a href="#conta">A conta</a><a href="#prazo">O prazo</a><a href="#riscos">Riscos e lei</a><a href="#proposta">Proposta</a>
+    <a href="#ciclo">O ciclo</a><a href="#simples">Em resumo</a><a href="#quem-ja-faz">Quem já faz</a><a href="#conta">A conta</a><a href="#prazo">O prazo</a><a href="#riscos">Riscos e lei</a><a href="#destino">Destino</a><a href="#comunicacao">Comunicação</a><a href="#proposta">Proposta</a>
   </nav>
 </header>
 
@@ -312,6 +349,82 @@ footer img{height:44px;width:auto}
   </div>
 </div></section>
 
+<section class="band" id="destino"><div class="wrap">
+  <div class="intro"><div><div class="kick">Destino da peça</div><h2>Legging de poliamida não vira legging nova</h2></div><p class="mute">No Brasil, nenhuma empresa transforma roupa usada de poliamida ou poliéster com elastano em roupa nova. O elastano derrete antes, trava as máquinas, e a malha seamless não desfia bem. O que existe hoje é esta escada, do melhor para o pior destino.</p></div>
+  <div class="ladder" role="list">
+    <div class="rung r1" role="listitem"><span class="k">1</span><div class="bx"><b>Vira Art Upcycle</b><span>a Rawin corta e costura de novo: o melhor uso</span></div></div>
+    <div class="rung r2" role="listitem"><span class="k">2</span><div class="bx"><b>Desfibragem</b><span>vira enchimento, manta ou feltro</span></div></div>
+    <div class="rung r3" role="listitem"><span class="k">3</span><div class="bx"><b>Recuperação de energia</b><span>queimada em forno de cimento</span></div></div>
+    <div class="rung r4" role="listitem"><span class="k">4</span><div class="bx"><b>Aterro</b><span>o que o programa quer evitar</span></div></div>
+  </div>
+  <p class="mute" style="font-size:14px;margin-top:10px">Peças 100% algodão podem ser desfibradas e virar fio de novo. A Riachuelo, por exemplo, desfibra só o algodão, e o resto vira energia. A reciclagem química de poliamida existe na Rhodia, mas só para uniformes da própria empresa.</p>
+
+  <div class="intro" style="margin-top:clamp(40px,5vw,72px)"><div><div class="kick">Quem recebe</div><h2>Os parceiros possíveis</h2></div><p class="mute">Verificados em fontes públicas em 11/12/2026. Preço, volume mínimo e aceitação de roupa usada sintética precisam ser confirmados por contato direto: quase ninguém publica.</p></div>
+  <div class="scroll"><table class="stack">
+    <thead><tr><th>Parceiro</th><th>Onde</th><th>O que aceita e o que faz</th><th>Serve para a Rawin?</th></tr></thead>
+    <tbody id="parc"></tbody>
+  </table></div>
+
+  <div class="g2" style="margin-top:clamp(32px,4vw,56px)">
+    <div class="card"><h3>Prova de destino que a Rawin deve exigir</h3><ul class="chk">
+      <li><span><b>MTR e CDF</b> do sistema oficial (SINIR, ou SIGOR/CETESB em SP). Certificado "da casa" sozinho não basta.</span></li>
+      <li><span><b>Licença de operação</b> de quem dá o destino final, não só de quem transporta.</span></li>
+      <li><span><b>Quilos por destino</b>, por escrito: quanto foi desfibrado, quanto virou energia, quanto foi para aterro.</span></li>
+      <li><span><b>Nome de cada etapa.</b> Se a triagem repassa o material, o comprovante precisa mostrar para quem.</span></li>
+    </ul></div>
+    <div class="card" style="background:var(--dk);color:var(--pp);border-color:var(--dk)"><span class="tag ok">Recomendado</span><h3>Caminho em três passos</h3><ol style="margin:0;padding-left:20px;display:grid;gap:8px">
+      <li><b>Separar na Rawin:</b> o que dá vai para a Art Upcycle; o resto é separado por fibra e cor, sem zíper e elástico.</li>
+      <li><b>Retalhar</b> para as peças usadas (pacote até 200 kg, com certificado), exigindo MTR, CDF e o destino real do sintético.</li>
+      <li><b>Poliverde</b> para os retalhos de corte de poliamida da Performance. Com volume, conversar com a Rhodia e com o fornecedor do tecido.</li>
+    </ol></div>
+  </div>
+</div></section>
+
+<section class="band dark" id="comunicacao"><div class="wrap">
+  <div class="intro"><div><div class="kick">Comunicação</div><h2>Como anunciar sem pegar mal</h2></div><p>Desde nov/2025, o CONAR exige que toda alegação ambiental seja verdadeira, qualificada e verificável, inclusive "economia circular" e destino pós-consumo, considerando o que é possível no Brasil. Se alguém dissecar, o texto precisa aguentar.</p></div>
+  <div class="gold">
+    <div><i>1</i>Número no lugar de adjetivo. Sem número ou documento, não sai.</div>
+    <div><i>2</i>Diga para onde vai cada quilo, inclusive o que não se aproveita.</div>
+    <div><i>3</i>Nunca prometa que sintético vira peça nova. Diga o processo real.</div>
+    <div><i>4</i>O cupom é rodapé, não manchete.</div>
+    <div><i>5</i>Tudo verificável a um clique: página, QR code, relatório.</div>
+  </div>
+
+  <div class="scroll"><table class="dd stack">
+    <thead><tr><th>Não diga</th><th>Pode dizer</th><th>Por quê</th></tr></thead>
+    <tbody id="dd"></tbody>
+  </table></div>
+
+  <div class="post">
+    <div class="phone" aria-label="Exemplo de post no Instagram">
+      <div class="ph"><img src="img/logo.png" alt=""><b>rawin</b></div>
+      <div class="shot"><img src="img/corte.jpg" alt="Tecido sendo cortado para upcycling" loading="lazy"><span>Sua peça Rawin não acaba no lixo comum.</span></div>
+      <div class="txt">
+        <p>Primeiro: usa. Usa muito. Não dá mais? Aí devolve.</p>
+        <p>Peça Rawin com 6 meses ou mais pode voltar pra gente na [loja].</p>
+        <p>Tecido que ainda dá caldo vira Art Upcycle. O resto vai pra [parceiro], em [cidade], que transforma em [produto real].</p>
+        <p>Legging e top de poliamida ainda não viram peça nova: ninguém faz isso em escala no Brasil. A gente prefere contar do que fingir.</p>
+        <p>Como agradecimento, 15% na próxima compra. Cada lote, a gente mostra: quilos, destino, fotos.</p>
+        <p style="color:var(--lim)">Regulamento e números: [link]</p>
+      </div>
+    </div>
+    <div>
+      <h3 style="font-size:28px;margin-bottom:12px">Um modelo de post honesto</h3>
+      <p style="color:#d9d2c6">O texto ao lado segue as cinco regras: começa pelo uso, diz o destino por etapa, admite o limite do sintético e deixa o cupom para o fim. Os colchetes são para os dados reais, que só entram depois de fechar o parceiro.</p>
+      <p style="color:#d9d2c6">Por que tirar o cupom da manchete: uma pesquisa de 2026 mostrou que só 35% dos consumidores se dizem motivados por voucher para peça nova. E o relatório "Take-Back Trickery" critica justamente os programas que usam o desconto como isca, porque eles estimulam a compra.</p>
+      <h3 style="margin-top:24px">Quem já se deu mal</h3>
+      <div class="cases2" id="bk" style="grid-template-columns:repeat(2,minmax(0,1fr))"></div>
+    </div>
+  </div>
+
+  <div class="qa">
+    <div class="card"><h3>"Isso é só desconto pra vender mais."</h3><p>Faz sentido desconfiar. Por isso o cupom vale também na Art Upcycle, que é feita com peça devolvida, e dá para devolver sem pegar cupom. Os números de cada trimestre estão em [link].</p></div>
+    <div class="card"><h3>"Pra onde vai a peça de verdade?"</h3><p>No último trimestre: [X] kg recebidos, [Y] kg viraram Art Upcycle, [Z] kg foram para [parceiro], que transforma em [produto], e [W] kg não tiveram aproveitamento e foram para [destino]. Comprovantes em [link].</p></div>
+    <div class="card"><h3>"Poliéster não se recicla."</h3><p>Em roupa nova, quase nunca, e você tem razão. Por isso não dizemos que sua legging vira legging. O sintético vai para [processo real]. É reaproveitamento de menor valor, e preferimos dizer isso claramente.</p></div>
+    <div class="card"><h3>"6 meses é descarte precoce."</h3><p>Concordamos que é pouco para uma roupa. Seis meses é o mínimo para participar, para evitar quem compra só para pegar cupom. Não é a vida que esperamos da peça: a ordem é usar, consertar, passar adiante e, por último, devolver.</p></div>
+  </div>
+</div></section>
+
 <section class="band dark" id="proposta"><div class="wrap">
   <div class="intro"><div><div class="kick">Proposta</div><h2>Piloto de 3 a 6 meses</h2></div><p>Um rascunho de regulamento, em forma de etiqueta, para levar ao advogado e ao contador antes de publicar.</p></div>
   <div class="prop">
@@ -322,8 +435,8 @@ footer img{height:44px;width:auto}
         <li><b>Quem pode:</b> qualquer cliente com uma camiseta Rawin, identificada pela etiqueta ou pelo número do pedido.</li>
         <li><b>Quando:</b> a partir de 6 meses depois da compra, sem data-limite. Lembretes por e-mail aos 6 e aos 12 meses.</li>
         <li><b>Onde entregar:</b> na loja física ou em evento da marca. Pelo correio, só com postagem paga pelo cliente.</li>
-        <li><b>Estado da peça:</b> qualquer estado. A peça vira Art Upcycle, vai para doação ou segue para reciclagem com parceiro.</li>
-        <li><b>O que ganha:</b> cupom de 15% na próxima compra, de uso único, com código pessoal e desconto máximo de 15% do preço da camiseta devolvida.</li>
+        <li><b>Estado da peça:</b> qualquer estado. O que der vira Art Upcycle; o resto vai para parceiro com certificado de destinação, e a Rawin diz o destino real de cada parte.</li>
+        <li><b>O que ganha:</b> cupom de 15% na próxima compra, de uso único, com código pessoal e desconto máximo de 15% do preço da camiseta devolvida. Vale também na Art Upcycle, e quem preferir pode devolver sem cupom.</li>
         <li><b>Validade e limites:</b> 90 dias, um cupom por camiseta, não acumulável. Gerado só depois que a peça é recebida e conferida.</li>
         <li><b>Transparência:</b> a cada trimestre, a Rawin publica quantas camisetas voltaram e o que virou cada lote, com foto.</li>
       </ol>
@@ -331,7 +444,7 @@ footer img{height:44px;width:auto}
   </div>
   <div class="g2" style="margin-top:clamp(30px,4vw,56px)">
     <div class="card"><h3>O que medir no piloto</h3><p>Quantos clientes devolvem, quantos cupons são usados, o valor médio da compra com cupom e quantas vezes esses clientes compram, comparados com quem não participou. Com esses quatro números, a conta deixa de ser premissa.</p></div>
-    <div class="card"><h3>Para fazer antes de lançar</h3><p>Escolher uma recicladora com comprovante de destino (Retalhar ou desfibradora; algodão 100% primeiro), cotar o frete reverso com o CEP real, fechar o regulamento com o advogado e o tratamento fiscal com o contador.</p></div>
+    <div class="card"><h3>Para fazer antes de lançar</h3><p>Fechar com a Retalhar (pacote até 200 kg) exigindo MTR e CDF e o destino por quilo, mandar retalhos de poliamida para a Poliverde, cotar o frete reverso com o CEP real, fechar o regulamento com o advogado e o tratamento fiscal com o contador.</p></div>
   </div>
 </div></section>
 
@@ -383,6 +496,24 @@ sefaz:["SEFAZ-SP: desconto incondicional (RC 8956/2016)","https://legislacao.faz
 cupom:["Nuvemshop: como criar cupons","https://atendimento.nuvemshop.com.br/pt_BR/cupons/como-criar-cupons-de-desconto"],
 melhor:["Melhor Envio: logística reversa","https://melhorenvio.com.br/blog/sobre-nos/melhor-envio-logistica-reversa/"],
 emf:["Ellen MacArthur Foundation: moda","https://www.ellenmacarthurfoundation.org/topics/fashion/action"],
+retalharsite:["Retalhar: destinação de uniformes e tecidos","https://retalhar.com.br"],
+riach:["Mercado & Consumo: hub de reciclagem da Riachuelo","https://mercadoeconsumo.com.br/16/09/2026/sustentabilidade/riachuelo-cria-hub-de-reciclagem-e-lanca-jeans-com-fibras-reaproveitadas/"],
+poliverde:["Poliverde: reciclagem de poliamida","https://www.poliverde.com.br/"],
+rhodia:["Rhodia: uniformes de poliamida recicláveis","https://www.solvay.com/pt-br/comunicado-de-imprensa/rhodia-cria-projeto-com-uniformes-reciclaveis-para-colaboradores-de-todo-o"],
+renovar:["Renovar Têxtil: desfibragem","https://renovartextil.com.br/"],
+jf:["JF Fibras: desfibrado sintético","https://www.jffibras.com.br/"],
+repreve:["Repreve: poliéster circular","https://repreve.com/our-products/circular-polyester"],
+ecoponto:["Prefeitura de SP: Ecoponto Têxtil do Brás","https://prefeitura.sp.gov.br/web/mooca/w/prefeitura-inaugura-no-br%C3%A1s-primeiro-ecoponto-exclusivo-para-receber-restos-de-tecido-e-combater-descarte-irregular"],
+elastano:["Fast Company Brasil: por que elastano trava a reciclagem","https://fastcompanybrasil.com/?p=245962"],
+cdf:["Gov.br: Certificado de Destinação Final","https://www.gov.br/pt-br/servicos/obter-certificado-de-destinacao-final-de-residuos-1"],
+anexou:["CONAR: art. 36 e Anexo U (2025)","https://conar.wpenginepowered.com/wp-content/uploads/2026/08/271025_ARTIGO36_ANEXO_U_v7.pdf"],
+acm:["ACM: H&M e Decathlon mudam alegações","https://acm.nl/en/publications/going-forward-decathlon-and-handm-will-provide-better-information-about-sustainability-consumers"],
+agcm:["AGCM: multa à Shein na Itália","https://en.agcm.it/en/media/press-releases/2025/8/PS12709"],
+shfr:["Euronews: multa à Shein na França","https://www.euronews.com/2025/07/04/france-hands-shein-40-million-fine-for-deceptive-commercial-practices"],
+cma:["CMA: compromissos de ASOS, Boohoo e Asda","https://www.gov.uk/government/news/green-claims-cma-secures-landmark-changes-from-asos-boohoo-and-asda"],
+eu:["UE: Diretiva Empowering Consumers","https://www.enterprise.gov.ie/en/what-we-do/the-business-environment/empowering-consumers-for-the-green-transition/"],
+fu:["FashionUnited: por que clientes pouco usam coleta","https://fashionunited.com/news/business/clothing-take-back-why-consumers-rarely-use-brand-schemes/2026113076002"],
+nudierep:["Nudie Jeans: consertos grátis","https://www.nudiejeans.com/free-repairs"],
 retalhar:["Portal da Indústria: onde descartar roupas","https://noticias.portaldaindustria.com.br/noticias/sustentabilidade/como-descartar-roupas-que-nao-posso-doar/"]
 };
 const keys=Object.keys(S);
@@ -447,6 +578,28 @@ document.querySelectorAll('[data-p]').forEach(b=>b.addEventListener('click',()=>
 setP('loja');
 
 
+const PA=[["Retalhar","Barueri, SP","Recebe roupas e uniformes de empresas, faz triagem e desfibragem. Pacote para até 200 kg e certificado de destinação. Na Riachuelo, o que não é algodão vira energia.","Sim, é o principal. Exigir MTR e CDF e o destino real do sintético.",["retalharsite","riach"]],
+["Poliverde","Londrina, PR","Recicla retalho industrial de poliamida, inclusive com elastano, e vira pellet. Emite CDF. Não aceita roupa usada nem poliéster.","Só para os retalhos de corte da Performance.",["poliverde"]],
+["Rhodia (Syensqo)","Santo André, SP","Reciclagem química de poliamida 6.6, testada com uniformes da própria empresa.","Talvez, com volume. Não há programa aberto a marcas.",["rhodia"]],
+["Renovar Têxtil e JF Fibras","Grande SP","Desfibram sintético para enchimento e manta. A Renovar não aceita roupa usada nem muito elastano; mínimo de 200 kg.","Pouco provável para peça usada.",["renovar","jf"]],
+["Unifi (Repreve)","Brasil","Programa de recolhimento de poliéster voltado a fábricas e confecções.","Não encontrado para marca pequena.",["repreve"]],
+["Ecoponto Têxtil do Brás","São Paulo, SP","Público e grátis; o tecido vira combustível para forno de cimento.","Só como último recurso: não comprova destino.",["ecoponto"]]];
+document.getElementById('parc').innerHTML=PA.map(r=>`<tr><td>${r[0]}</td><td style="white-space:nowrap">${r[1]}</td><td>${r[2]} ${r[4].map(ref).join(' ')}</td><td>${r[3]}</td></tr>`).join('');
+const DD=[["Moda sustentável","Na Art Upcycle, [X]% do tecido de cada peça vem de roupas reaproveitadas.","Termo genérico só com qualificador (CONAR, Anexo U)."],
+["Peças 100% recicladas","Esta peça tem [X]% de poliamida reciclada; o resto é elastano novo.","Qualquer parte não reciclada desmente o 100%."],
+["Nossas peças são recicláveis","A peça devolvida vai para [parceiro], que transforma em [produto].","A alegação tem de valer para o Brasil real (Anexo U, 9.2)."],
+["Lixo zero / nada vai pro lixo","De [X] kg recebidos, [Y] viraram Art Upcycle e [W] foram para [destino].","Omitir o rejeito é publicidade enganosa (CDC, art. 37)."],
+["Economia circular / fechamos o ciclo","A peça volta pra gente e tem um destino que a gente mostra.","O CONAR cita \"economia circular\" e exige prova técnica."],
+["Devolva e salve o planeta","Devolver é melhor que o lixo comum. Usar por mais tempo é melhor ainda.","O benefício precisa ser relevante diante do impacto total."],
+["Troque sua peça velha e ganhe 15%!","Quando não servir mais, devolve. Como agradecimento, 15% na próxima compra.","Cupom como isca é a crítica central dos programas de coleta."],
+["Linha Eco, Green ou Consciente","Art Upcycle: feita com tecido que já existia.","H&M teve de mudar a linha Conscious na Noruega e na Holanda."],
+["Selo verde próprio com folhinha","Ícone neutro com link para \"como funciona\".","Selo não pode sugerir certificação que não existe."],
+["Sem microplástico / não polui","Dica: lave do avesso, a frio, em saco de lavagem.","Poliamida e poliéster soltam microfibra; \"livre de\" exige prova."],
+["A marca mais sustentável do streetwear","(não comparar)","Comparação só com prova verificável."],
+["Vamos reciclar 100% até 2028","Meta: [X] peças devolvidas em [ano], com relatório trimestral.","Meta futura precisa de plano, prazo e acompanhamento."]];
+document.getElementById('dd').innerHTML=DD.map(r=>`<tr><td>${r[0]}</td><td>${r[1]}</td><td>${r[2]}</td></tr>`).join('');
+const BK=[["€ 1 mi","Shein, Itália, 2025: \"circularidade\" e \"reciclável\" sem base real.","agcm"],["€ 40 mi","Shein, França, 2025: redução de emissões não comprovada, entre outras falhas.","shfr"],["3 de 4","peças de coleta rastreadas por AirTag não foram reusadas (H&M, Zara, C&A e outras, 2023).","hm1"],["€ 500 mil","doados pela H&M após rever a linha Conscious na Holanda, 2022.","acm"]];
+document.getElementById('bk').innerHTML=BK.map(b=>`<div class="card"><b>${b[0]}</b><p style="font-size:14.5px">${b[1]} ${ref(b[2])}</p></div>`).join('');
 document.querySelectorAll('#ctl input').forEach(i=>{const s=()=>i.style.setProperty('--v',((i.value-i.min)/(i.max-i.min)*100)+'%');s();i.addEventListener('input',s)});
 document.querySelectorAll('[data-p]').forEach(b=>b.addEventListener('click',()=>document.querySelectorAll('#ctl input').forEach(i=>i.style.setProperty('--v',((i.value-i.min)/(i.max-i.min)*100)+'%'))));
 document.querySelectorAll('.ref a, .cases a').forEach(a=>a.title='Abrir fonte');
